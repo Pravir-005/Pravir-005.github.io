@@ -1,0 +1,682 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pravir Nihar Maity | Developer & Researcher</title>
+
+    <meta name="description" content="Personal portfolio of Pravir Nihar Maity, AI/ML Developer and M.Tech CSE student.">
+
+    <meta name="color-scheme" content="dark light">
+
+    <script>
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        document.documentElement.dataset.theme = savedTheme || "dark";
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">PNM<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#explore">Explore</a>
+        </div>
+
+        <a href="https://github.com/Pravir-005"
+           target="_blank"
+           class="nav-github">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <button id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Switch to light theme"
+            title="Switch theme">
+
+          <i id="theme-icon" class="fas fa-sun"></i>
+
+        </button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                <span class="status-dot"></span>
+                AI/ML DEVELOPER & RESEARCH ENTHUSIAST
+            </p>
+
+            <h1>
+                Pravir Nihar<br>
+                <span>Maity.</span>
+            </h1>
+
+            <h2>
+                Building Intelligence.<br>
+                Engineering Possibilities.
+            </h2>
+
+            <p class="hero-description">
+                I'm an Integrated M.Tech Computer Science and
+                Engineering student passionate about Artificial
+                Intelligence, Machine Learning, Generative AI,
+                and building intelligent systems.
+                
+                I enjoy developing tools, experimenting with
+                neural networks, and exploring ideas that push
+                the boundaries of technology.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#explore" class="primary-btn">
+                    Explore My Work
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/pravir-maity/"
+                   target="_blank"
+                   class="secondary-btn">
+                    <i class="fab fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="center-symbol">
+                <i class="fas fa-brain"></i>
+            </div>
+
+            <!-- FLOATING CODE PANELS -->
+
+            <div class="code-float code-float-one" aria-hidden="true">
+
+                <div class="code-header">
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-filename">neural_net.py</span>
+                </div>
+
+                <div class="code-content">
+                    <span class="code-purple">class</span>
+                    <span class="code-blue"> NeuralNetwork</span>:
+                    <br>
+                    &nbsp;&nbsp;<span class="code-purple">def</span>
+                    <span class="code-yellow">train</span>(self):
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;loss =
+                    <span class="code-green">0.024</span>
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span>
+                    <span class="code-green">loss</span>
+                </div>
+
+            </div>
+
+
+            <div class="code-float code-float-two" aria-hidden="true">
+
+                <div class="code-header">
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-dot"></span>
+                    <span class="code-filename">terminal</span>
+                </div>
+
+                <div class="code-content">
+                    <span class="code-green">$</span> python train.py
+                    <br>
+                    <span class="code-muted">Training model...</span>
+                    <br>
+                    <span class="code-green">✓</span> Model initialized
+                    <br>
+                    <span class="code-green">✓</span> Training complete
+                </div>
+
+            </div>
+
+
+            <!-- FLOATING ASCII CHARACTERS -->
+
+            <div class="ascii-float ascii-one" aria-hidden="true">
+                { 01 }
+            </div>
+
+            <div class="ascii-float ascii-two" aria-hidden="true">
+                &lt;/&gt;
+            </div>
+
+            <div class="ascii-float ascii-three" aria-hidden="true">
+                λ ∑
+            </div>
+
+            <div class="ascii-float ascii-four" aria-hidden="true">
+                0101
+            </div>
+
+            <div class="ascii-float ascii-five" aria-hidden="true">
+                { AI }
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <p class="section-label">01 / INTRODUCTION</p>
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-layout">
+
+            <div class="about-photo-wrap">
+                <div class="about-photo-ring" aria-hidden="true"></div>
+                <img class="about-photo" src="assets/profile.jpg"
+                     alt="Portrait of Pravir Nihar Maity"
+                     loading="lazy">
+                <span class="photo-caption"><i class="fas fa-circle"></i> AI/ML • Developer</span>
+            </div>
+
+            <div class="about-card">
+
+            <p>
+                Hello! I'm <strong>Pravir Nihar Maity</strong>,
+                an Integrated M.Tech Computer Science and
+                Engineering student at Sri Ramakrishna
+                Engineering College, Coimbatore.
+            </p>
+
+            <p>
+                I'm passionate about Artificial Intelligence
+                and building practical software solutions.
+                My primary programming language is Python,
+                which I frequently use to develop developer
+                utilities, AI applications, automation tools,
+                and experimental systems.
+            </p>
+
+            <p>
+                My technical interests include Machine Learning,
+                Deep Learning, Natural Language Processing,
+                Generative AI, Agentic AI, Large Language Models,
+                Retrieval-Augmented Generation (RAG), and
+                AI Security.
+            </p>
+
+            <p>
+                I enjoy understanding how things work internally,
+                not just using existing libraries. I experiment
+                with neural network architectures, build models
+                from scratch, explore LLM internals, and develop
+                tools that solve practical problems.
+            </p>
+
+            <p>
+                I'm also interested in interdisciplinary
+                applications of AI, particularly AI and
+                Cryptography, Game Theory, and intelligent
+                systems.
+            </p>
+
+            <p>
+                My long-term goal is to become a strong
+                AI/ML Engineer, contribute to meaningful
+                research, and build technologies that
+                make a real impact.
+            </p>
+
+            <div class="resume-actions">
+                <a class="primary-btn" href="assets/resume.pdf" target="_blank" rel="noopener">
+                    <i class="fas fa-file-pdf"></i> View Resume
+                </a>
+                <a class="secondary-btn" href="assets/resume.pdf" download="Pravir_Nihar_Maity_Resume.pdf">
+                    <i class="fas fa-download"></i> Download PDF
+                </a>
+            </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+
+        <p class="section-label">02 / EXPERTISE</p>
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fas fa-brain"></i>
+                <h3>AI & Machine Learning</h3>
+                <p>
+                    Machine Learning, Deep Learning,
+                    Neural Networks, NLP, Generative AI,
+                    Agentic AI.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Programming</h3>
+                <p>
+                    Python, C, Java, JavaScript,
+                    HTML, CSS.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>AI Frameworks</h3>
+                <p>
+                    PyTorch, LangChain, LangGraph,
+                    Hugging Face, Ollama.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-terminal"></i>
+                <h3>Development Tools</h3>
+                <p>
+                    Linux, Git, GitHub, Bash,
+                    VS Code, APIs.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>AI Engineering</h3>
+                <p>
+                    RAG, Vector Databases,
+                    Embeddings, LLM Integration,
+                    Prompt Engineering.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-shield-halved"></i>
+                <h3>Other Interests</h3>
+                <p>
+                    AI Security, Cryptography,
+                    Game Theory, Intelligent Systems.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPLORE SECTION -->
+    <section id="explore" class="section">
+
+        <p class="section-label">03 / PORTFOLIO</p>
+
+        <h2 class="section-title">Explore My Work</h2>
+
+        <p class="section-description">
+            A collection of tools I've developed and
+            research-oriented projects I've explored.
+        </p>
+
+        <div class="explore-grid">
+
+            <!-- MY TOOLS -->
+            <div class="explore-card" onclick="showSection('tools')">
+
+                <div class="explore-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+
+                <h3>My Tools</h3>
+
+                <p>
+                    Developer tools, AI applications,
+                    software utilities, and experimental
+                    projects built by me.
+                </p>
+
+                <span>
+                    EXPLORE TOOLS
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+
+            <!-- MY RESEARCH -->
+            <div class="explore-card" onclick="showSection('research')">
+
+                <div class="explore-icon">
+                    <i class="fas fa-microscope"></i>
+                </div>
+
+                <h3>My Research</h3>
+
+                <p>
+                    Research explorations, neural network
+                    experiments, technical implementations,
+                    and scientific interests.
+                </p>
+
+                <span>
+                    EXPLORE RESEARCH
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <!-- MY TOOLS SECTION -->
+    <section id="tools" class="section hidden">
+
+        <button class="back-btn" onclick="goBack()">
+            <i class="fas fa-arrow-left"></i> Back
+        </button>
+
+        <p class="section-label">04 / DEVELOPMENT</p>
+
+        <h2 class="section-title">My Tools</h2>
+
+        <p class="section-description">
+            A collection of software, developer utilities,
+            and practical applications I've designed
+            and developed.
+        </p>
+
+        <div class="project-list">
+
+            <!-- LMBENCH -->
+            <a href="https://github.com/Pravir-005/lmbench"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>lmbench</h3>
+
+                    <p>
+                        An LLM benchmarking utility for evaluating
+                        model performance, inference speed,
+                        and hardware compatibility.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: LLM ENGINEERING</span>
+                        <span>BUILT WITH: PYTHON, OLLAMA, NVIDIA-ML-PY, TYPER, HTTPX, PSUTIL</span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+
+            <!-- MYDONUT -->
+            <a href="https://github.com/Pravir-005/mydonut"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>mydonut</h3>
+
+                    <p>
+                        A customizable animated ASCII donut
+                        generator with interactive controls
+                        for appearance, themes, colours, and size.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: CREATIVE PROGRAMMING</span>
+                        <span>BUILT WITH: PYTHON</span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+
+            <!-- CODEMORPH -->
+            <a href="https://github.com/Pravir-005/codemorph"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>codemorph</h3>
+
+                    <p>
+                        A developer utility for code conversion,
+                        algorithm visualization, pseudocode
+                        generation.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: DEVELOPER PRODUCTIVITY</span>
+                        <span>BUILT WITH: PYTHON, LOCAL LLM </span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+
+            <!-- GLITCHGOD -->
+            <a href="https://github.com/Pravir-005/glitchgod"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>glitchgod</h3>
+
+                    <p>
+                        A browser-based glitch art generator that transforms
+                        images and text into striking digital distortions,
+                        with real-time canvas effects and artwork export.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: CREATIVE PROGRAMMING / DIGITAL ART</span>
+                        <span>BUILT WITH: HTML5, CSS3, JAVASCRIPT, CANVAS API</span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+
+            <!-- GLYPHREEL -->
+            <a href="https://github.com/Pravir-005/glyphreel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>glyphreel</h3>
+
+                    <p>
+                        A desktop video player that converts videos into
+                        live ASCII art, with colour and monochrome modes,
+                        audio-track selection, playback controls, and fullscreen.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: MULTIMEDIA / CREATIVE COMPUTING</span>
+                        <span>BUILT WITH: PYTHON, OPENCV, NUMPY, TKINTER, FFMPEG</span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    
+    
+    <!-- MY RESEARCH SECTION -->
+    <section id="research" class="section hidden">
+
+        <button class="back-btn" onclick="goBack()">
+            <i class="fas fa-arrow-left"></i> Back
+        </button>
+
+        <p class="section-label">05 / RESEARCH & EXPERIMENTATION</p>
+
+        <h2 class="section-title">My Research</h2>
+
+        <p class="section-description">
+            Exploring the fundamentals of artificial
+            intelligence through implementation,
+            experimentation, and independent development.
+        </p>
+
+        <div class="project-list">
+
+            <a href="https://github.com/Pravir-005/MyMiniLLM"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-card">
+
+                <div class="project-info">
+
+                    <h3>MyMiniLLM</h3>
+
+                    <p>
+                        An experimental language model built
+                        from scratch, exploring Transformer
+                        architecture, tokenization, embeddings,
+                        self-attention, and neural network
+                        training.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>DOMAIN: DEEP LEARNING & LLM RESEARCH</span>
+                        <span>BUILT WITH: PYTHON, PYTORCH, NUMPY</span>
+                    </div>
+
+                </div>
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section">
+
+        <p class="section-label">06 / GET IN TOUCH</p>
+
+        <h2 class="section-title">Let's Connect.</h2>
+
+        <p>
+            Interested in collaborating, discussing AI,
+            or exploring new ideas? Feel free to reach out.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="https://www.linkedin.com/in/pravir-maity/"
+               target="_blank">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+
+            <a href="https://github.com/Pravir-005"
+               target="_blank">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+
+            <a href="mailto:ppravir092@gmail.com">
+                <i class="fas fa-envelope"></i> Email
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Pravir Nihar Maity.
+            Built with curiosity and code.
+        </p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
